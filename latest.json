@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "revision": 112,
- "master": "51c97ed55f6490218f25a7d2428c445ff875adb5a7c304b06d63c3307d542ad3",
- "updated": 1798168880,
- "file": "live-catalog-eb48c7ee56e9c507.json",
- "size": 2335585,
- "sha256": "eb48c7ee56e9c5071153df8e04f7b2641e38ba6c53c5117a5aa889faba92869a",
+ "revision": 113,
+ "master": "d0633707722d8f0b90faf8403aacd2fe5f281d1ac48b214f6372bc2308a122aa",
+ "updated": 1798251715,
+ "file": "live-catalog-954afa1f6e40c378.json",
+ "size": 2359692,
+ "sha256": "954afa1f6e40c37810d9ffc1df70a5d0217dd832fa9c5dd9db4e071cf984f38e",
  "shows": 428,
- "day": "2026-12-25",
- "content": "79955c33582afe873f87ed2902cc56f9afb28d7888356982b966255dd2c58197"
+ "day": "2026-12-26",
+ "content": "1fe9a973b1d3a11e5e3079afb501d5299c34633989749fc28f6822cb740bbc30"
 }
